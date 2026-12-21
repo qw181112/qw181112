@@ -22,6 +22,7 @@ Software Test Engineer & Builder（軟體測試工程師）— 專注於 **自�
 | [**mhs-auto-qa**](https://github.com/qw181112/mhs-auto-qa) | Microsoft Intune MHS 企業級端到端自動化測試框架（Dual-Gate＋自動 PII 遮蔽） | Python, Playwright, Android ADB, CI/CD |
 | [**live-caption-desktop**](https://github.com/qw181112/live-caption-desktop) | Windows 11 100% 免費本機 AI 即時字幕與雙軌翻譯套件 | Python, CUDA faster-whisper, Ollama, RapidOCR |
 | [**live-translate-mobile**](https://github.com/qw181112/live-translate-mobile) | 零伺服器單檔 PWA 行動端雙向即時語音翻譯官 | HTML/JS PWA, Gemini Live API |
+| [quicksnip](https://github.com/qw181112/quicksnip) | Windows 11 零依賴單檔截圖、長截圖與深色標註工具 | C# 5.0 (.NET 4.x), Win32 API, CI/CD |
 
 ---
 
