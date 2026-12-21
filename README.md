@@ -17,11 +17,11 @@ Software Test Engineer & Builder（軟體測試工程師）— 專注於 **自�
 
 ### 🚀 More Projects
 
-| Project | Domain | Tech Stack | Link |
-| :--- | :--- | :--- | :--- |
-| [**mhs-auto-qa**](https://github.com/qw181112/mhs-auto-qa) | Intune MHS 企業級端到端自動化測試框架 | Python, QA Automation, CI/CD | [Repository](https://github.com/qw181112/mhs-auto-qa) |
-| [**live-caption-desktop**](https://github.com/qw181112/live-caption-desktop) | Windows 桌面即時字幕與語音辨識工具 | Python, Desktop UI, Speech-to-Text | [Repository](https://github.com/qw181112/live-caption-desktop) |
-| [**live-translate-mobile**](https://github.com/qw181112/live-translate-mobile) | 輕量單頁行動端即時翻譯工具 | HTML/JS, Web Speech / Translation API | [Repository](https://github.com/qw181112/live-translate-mobile) |
+| Project | Domain | Tech Stack |
+| :--- | :--- | :--- |
+| [**mhs-auto-qa**](https://github.com/qw181112/mhs-auto-qa) | Microsoft Intune MHS 企業級端到端自動化測試框架（Dual-Gate＋自動 PII 遮蔽） | Python, Playwright, Android ADB, CI/CD |
+| [**live-caption-desktop**](https://github.com/qw181112/live-caption-desktop) | Windows 11 100% 免費本機 AI 即時字幕與雙軌翻譯套件 | Python, CUDA faster-whisper, Ollama, RapidOCR |
+| [**live-translate-mobile**](https://github.com/qw181112/live-translate-mobile) | 零伺服器單檔 PWA 行動端雙向即時語音翻譯官 | HTML/JS PWA, Gemini Live API |
 
 ---
 
